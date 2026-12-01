@@ -1,217 +1,177 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rawda Ahmed</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    body {
-      font-family: Georgia, "Times New Roman", serif;
-      background: #f7f4ef;
-      color: #2c2a26;
-      line-height: 1.6;
-    }
+    <title>My Personal Portfolio</title>
 
-    header {
-      background: #2c2a26;
-      color: #f7f4ef;
-      padding: 16px 24px;
-      position: sticky;
-      top: 0;
-    }
-
-    .bar {
-      max-width: 720px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    nav {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: #f7f4ef;
-      text-decoration: none;
-    }
-
-    nav a:hover {
-      text-decoration: underline;
-    }
-
-    #night-mode {
-      background: transparent;
-      color: #f7f4ef;
-      border: 1px solid #f7f4ef;
-      border-radius: 999px;
-      padding: 6px 14px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 15px;
-      cursor: pointer;
-    }
-
-    #night-mode:hover {
-      background: #f7f4ef;
-      color: #2c2a26;
-    }
-
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 48px 24px;
-    }
-
-    section {
-      padding: 40px 0;
-      border-bottom: 1px solid #e2dcd2;
-    }
-
-    section:last-child {
-      border-bottom: none;
-    }
-
-    h1 {
-      font-size: 42px;
-      line-height: 1.2;
-      margin-bottom: 12px;
-    }
-
-    h2 {
-      font-size: 28px;
-      margin-bottom: 16px;
-    }
-
-    p {
-      font-size: 18px;
-      margin-bottom: 12px;
-    }
-
-    .card {
-      background: #fff;
-      border: 1px solid #e2dcd2;
-      padding: 20px;
-      border-radius: 8px;
-    }
-
-    a.email {
-      color: #6b4f2a;
-    }
-
-    footer {
-      background: #2c2a26;
-      color: #f7f4ef;
-      text-align: center;
-      padding: 20px 24px;
-    }
-
-    footer p {
-      font-size: 16px;
-      margin: 0;
-    }
-
-    body.night {
-      background: #1a1917;
-      color: #f3efe8;
-    }
-
-    body.night header,
-    body.night footer {
-      background: #11100e;
-    }
-
-    body.night section {
-      border-bottom-color: #3a3630;
-    }
-
-    body.night .card {
-      background: #242220;
-      border-color: #3a3630;
-    }
-
-    body.night a.email {
-      color: #e4c89a;
-    }
-  </style>
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header>
-    <div class="bar">
-      <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About Me</a>
-        <a href="#projects">My Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button id="night-mode" type="button" aria-pressed="false">Night mode</button>
-    </div>
-  </header>
 
-  <main>
-    <section id="home">
-      <h1>Rawda Ahmed</h1>
-      <p>Rawda Ahmed | Aspiring Software Engineer</p>
-      <p>I am a third-year Software Engineering student passionate about developing innovative, practical, and user-friendly digital solutions. I am continuously expanding my knowledge of web development and software technologies while strengthening my problem-solving and programming skills.</p>
-      <p>Welcome to my portfolio, where I showcase my projects, highlight my skills, and share my journey toward becoming a professional software engineer. This website marks the beginning of my journey in web development and reflects my commitment to continuous learning and growth.</p>
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav>
+            <h2 class="logo">My Portfolio</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+
+        <div class="home-content">
+
+            <!-- INTRODUCTION -->
+            <div class="intro">
+
+                <h1>Hello, I'm <span>Your Name</span></h1>
+
+                <h2>I'm a Student and Web Developer</h2>
+
+                <p>
+                    Welcome to my personal portfolio website.
+                    I am learning web development and creating
+                    beautiful websites using HTML and CSS.
+                    I enjoy technology, creativity, and solving problems.
+                </p>
+
+                <a href="#about" class="btn">Learn More</a>
+
+            </div>
+
+
+            <!-- PROFILE PHOTO -->
+            <div class="profile-photo">
+
+                <img src="my photo.png" alt="My Profile Photo">
+
+            </div>
+
+        </div>
+
     </section>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>My name is Rawda Ahmed, and I am a third-year Software Engineering student with a growing passion for web development and software technologies. I am continuously developing my technical skills and exploring new ways to create practical and user-friendly digital solutions.</p>
-      <p>This portfolio is my first web development project, showcasing the beginning of my journey in building websites and expanding my knowledge of software engineering.</p>
-    </section>
 
-    <section id="projects">
-      <h2>My Projects</h2>
-      <div class="card">
-        <h3>Student Portfolio</h3>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+
+        <h2>About Me</h2>
+
         <p>
-          A one-page website made with HTML. It has a short introduction,
-          this project list, and a way to contact me.
+            My name is Your Name. I am a student interested
+            in technology, programming, and web development.
+            I enjoy learning new skills and creating websites.
+            My goal is to become a professional web developer.
         </p>
-        <p>This is my first project.</p>
-      </div>
+
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>You can email me at:</p>
-      <p><a class="email" href="mailto:rawda7920@gmail.com">rawda7920@gmail.com</a></p>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skill-list">
+
+            <div class="skill">HTML</div>
+
+            <div class="skill">CSS</div>
+
+            <div class="skill">Communication</div>
+
+            <div class="skill">Problem Solving</div>
+
+        </div>
+
     </section>
-  </main>
 
-  <footer>
-    <p>© 2026 Rawda Ahmed. All Rights Reserved.</p>
-  </footer>
 
-  <script>
-    const nightButton = document.getElementById("night-mode");
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
 
-    function setNightMode(on) {
-      document.body.classList.toggle("night", on);
-      nightButton.setAttribute("aria-pressed", String(on));
-      nightButton.textContent = on ? "Day mode" : "Night mode";
-      localStorage.setItem("night-mode", on ? "on" : "off");
-    }
+        <h2>My Projects</h2>
 
-    if (localStorage.getItem("night-mode") === "on") {
-      setNightMode(true);
-    }
+        <div class="project-container">
 
-    nightButton.addEventListener("click", function () {
-      setNightMode(!document.body.classList.contains("night"));
-    });
-  </script>
+            <div class="project-card">
+
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    A personal website created using HTML
+                    and CSS to introduce myself and my skills.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Login Page</h3>
+
+                <p>
+                    A simple login page designed using HTML
+                    and CSS.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>School Website</h3>
+
+                <p>
+                    A basic school website that provides
+                    information about a school.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>Email: yourname@gmail.com</p>
+
+        <p>Phone: +251 900 000 000</p>
+
+        <p>Location: Addis Ababa, Ethiopia</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 My Personal Portfolio.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
 </body>
 </html>
